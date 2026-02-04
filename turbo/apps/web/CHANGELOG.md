@@ -1,5 +1,14 @@
 # Changelog
 
+## [12.0.1](https://github.com/vm0-ai/vm0/compare/web-v12.0.0...web-v12.0.1) (2026-02-04)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @vm0/core bumped to 8.1.0
+
 ## [12.0.0](https://github.com/vm0-ai/vm0/compare/web-v11.26.0...web-v12.0.0) (2026-02-04)
 
 
